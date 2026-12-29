@@ -48,14 +48,11 @@
     border-top: 1px solid var(--subjects-border);
 }
 
-.footer-bottom p {
+.footer-bottom a {
     margin: 0;
     color: #718195;
     font-size: 0.83rem;
 }
-
-
-
 
 
 /* GALLERY CTA */

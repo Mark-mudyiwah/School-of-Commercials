@@ -106,7 +106,7 @@ submitBtn ?
 
         enrollmentErrorSpan.innerHTML = ''
         try {
-            const response = await axios.post('https://formspree.io/f/mvzlrpqn', enrollmentData)
+            const response = await axios.post('https://formspree.io/f/xrpkjqqd', enrollmentData)
           
            
             console.log(response.data.status)
